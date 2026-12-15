@@ -1,7 +1,7 @@
 # Hi, I'm Jahnavi Gujju
 
 **Data Analyst | M.S. Health and Bioinformatics | Healthcare data, BI and machine learning**
-US
+**USA**
 
 I work where healthcare, finance and data meet. As a Business Analyst on an enterprise General Ledger migration, I write SQL to validate data, reconcile reports and build Power BI dashboards. In my M.S. at Grand Valley State University and an AI/ML internship, I built machine learning, NLP and computer vision projects on clinical and business data.
 
