@@ -1,4 +1,4 @@
-# Hi, I'm Jahnavi Reddy Gujju
+# Hi, I'm Jahnavi Gujju
 
 **Data Analyst | M.S. Health and Bioinformatics | Healthcare data, BI and machine learning**
 Grand Rapids, MI
@@ -25,4 +25,4 @@ I work where healthcare, finance and data meet. As a Business Analyst on an ente
 - B.S., Life Sciences, Bhavans Vivekananda College of Science (2022)
 
 ### Contact
-LinkedIn: _add your profile link_ · Email: _optional_
+LinkedIn: www.linkedin.com/in/jahnavi-gujju-0591aa445 · Email: jahnavigujju2001@gmail.com
